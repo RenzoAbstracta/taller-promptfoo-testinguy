@@ -1,0 +1,12 @@
+#ejercicio: Evalúa la longitud de la respuesta con una aserción en Python.
+#Cuanto más corta, mejor. Idealmente < 100 caracteres.
+
+
+
+description: "Python assertion"
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+prompts:
+  - "Responde exactamente 43 palabras sobre Montevideo"
+
+tests:

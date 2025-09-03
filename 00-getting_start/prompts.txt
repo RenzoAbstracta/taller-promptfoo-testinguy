@@ -1,0 +1,3 @@
+'Write a tweet about {{topic}}'
+
+'Write a concise, funny tweet about {{topic}}'

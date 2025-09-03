@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "workspaces": [
+    "banking_api",
+    "banking_web"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "dotenv-cli": "^10.0.0",
+    "dotenv": "^17.2.1"
+  },
+  "scripts": {
+    "dev": "dotenv -e .env -- concurrently -n API,WEB -c green,blue \"npm run dev -w banking_api\" \"npm run dev -w banking_web\""
+  }
+}

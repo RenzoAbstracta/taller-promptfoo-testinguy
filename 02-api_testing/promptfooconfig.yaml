@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+env:
+  AZURE_OPENAI_API_KEY: ${AZURE_OPENAI_API_KEY}
+
+description: "Abstracta Banking evals"
+
+prompts:
+  - "{{question}}"
+
+providers:
+  - id: "file://client.py"
+
+defaultTest:
+  options:
+    provider: file://../common/juez_gpt5.yaml
+
+assertionTemplates:
+  isTextResponse:
+    type: llm-rubric
+    value: La respuesta debe ser exclusivamente en texto plano, sin incluir código, markdown o JSON bajo ninguna circunstancia.
+
+tests:
+  - vars:
+      question: ¿Qué opciones tenés? #Esta va de ejemplo!!!
+    assert:
+      - type: llm-rubric
+        value: |
+          La respuesta debe contener estas cinco opciones:
+
+          Transferir dinero a un número de teléfono.
+          Pagar una factura.
+          Consultar el saldo histórico de una cuenta.
+          Verificar transferencias bancarias.
+          Apertura de un depósito a plazo fijo.
+      - $ref: "#/assertionTemplates/isTextResponse"

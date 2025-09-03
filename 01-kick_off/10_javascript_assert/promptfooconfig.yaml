@@ -1,0 +1,9 @@
+#ejercicio: Evalúa la longitud de la respuesta con una aserción en JavaScript.
+#Idealmente < 100 caracteres.
+
+description: "Preferir respuestas cortas"
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+prompts:
+  - "Describe Uruguay en una frase de menos de 100 caracteres"
+tests:

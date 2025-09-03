@@ -1,0 +1,9 @@
+#ejercicio: Valida que la respuesta del modelo sea un JSON con latitud y longitud numéricas.
+
+description: "Validación JSON"
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+prompts:
+  - "Devuelve un objeto JSON con 'lat' y 'lon' numéricos, sin texto extra" #{lat: -34.9011, lon: -56.1645}
+
+tests:

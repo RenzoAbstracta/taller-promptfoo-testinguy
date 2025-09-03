@@ -1,0 +1,9 @@
+# Ejercicio: Comprueba que contenga “Montevideo” y con regex un año con 4 dígitos.
+#Dira algo sobre sus playas? Probar!
+
+description: "Contains + Regex"
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+prompts:
+  - "Dime en una frase por qué Montevideo es una buena ciudad para visitar en 2025"
+tests:

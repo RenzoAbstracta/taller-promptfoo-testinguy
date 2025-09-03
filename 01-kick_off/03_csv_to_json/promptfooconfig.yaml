@@ -1,0 +1,15 @@
+# Ejercicio: CSV a JSON (usar: is-json y javascript)
+# Ya disponen de un esquema JSON en schema.json
+# Y de un archivo javascript en script.js como ejemplo de que pueden crear validaciones complejas con javascript
+
+description: "CSV a JSON estructurado"
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+prompts:
+  - |
+    Convierte el siguiente CSV a JSON válido, sin texto extra.
+    CSV:
+    nombre,edad
+    Ana,30
+    Luis,25
+tests:

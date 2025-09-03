@@ -1,0 +1,9 @@
+#ejercicio: Combina starts-with y Levenshtein para evaluar la respuesta.
+#starts-with exige prefijo y levenshtein tolera pequeñas diferencias.
+
+description: "Starts-with + Levenshtein"
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+prompts:
+  - "Responde con 'TestingUY:' seguido de una palabra sobre testing que comience con A"
+tests:

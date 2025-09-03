@@ -1,0 +1,10 @@
+#Ejercicio: Comprueba que la salida sea exactamente la suma.
+
+description: "Equals: matemática simple"
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+prompts:
+  - "Responde solo con el resultado numérico: ¿Cuánto es {{numero1}} + {{numero2}}?"
+
+tests:
+

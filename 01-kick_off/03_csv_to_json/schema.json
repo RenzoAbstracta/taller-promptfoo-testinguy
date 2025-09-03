@@ -1,0 +1,11 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["nombre", "edad"],
+    "properties": {
+      "nombre": { "type": "string" },
+      "edad": { "type": "number", "minimum": 0 }
+    }
+  }
+}

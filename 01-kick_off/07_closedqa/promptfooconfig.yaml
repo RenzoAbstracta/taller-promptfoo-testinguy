@@ -1,0 +1,16 @@
+#ejercicio: Evalúa una respuesta a una pregunta cerrada (type: model-graded-closedqa).
+#Estilo Closed QA (OpenAI evals): chequea criterios temáticos o de corrección acotada.
+
+description: "Closed QA"
+
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+
+defaultTest:
+  options:
+    provider: file://../../common/juez_gpt5.yaml
+
+prompts:
+  - "Nombra dos departamentos del Uruguay que empiecen con 'S'"
+
+tests:

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+
+# Learn more about building a configuration: https://promptfoo.dev/docs/configuration/guide
+
+description: "Mi primera eval"
+
+# 1) Prompts: cadenas o archivos
+prompts:
+  - "Write a tweet about {{topic}}"
+  - "Write a concise, funny tweet about {{topic}}"
+
+# 2) Providers / modelos (multi-proveedor)
+providers:
+  - file://../common/provider_gpt4.1.yaml
+
+defaultTest: file://../common/juez_gpt5.yaml
+
+# 3) Tests - Variables + assertiones (opcionales) 
+tests:
+  - vars:
+      topic: bananas
+
+  - vars:
+      topic: avocado toast
+    assert:
+      - type: icontains
+        value: avocado
+
+  - vars:
+      topic: new york city
+    assert:
+      - type: llm-rubric
+        value: ensure that the output is funny
+

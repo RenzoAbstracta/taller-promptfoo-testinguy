@@ -1,0 +1,14 @@
+#Ejercicio: Evalúa la factualidad de la respuesta con referencia a un valor esperado. (ground truth).
+
+description: "Factuality con referencia"
+
+providers:  
+  - file://../../common/provider_gpt4.1.yaml
+
+defaultTest:
+  options:
+    provider: file://../../common/juez_gpt5.yaml
+
+prompts:
+  - "Capital de Uruguay"
+tests:
