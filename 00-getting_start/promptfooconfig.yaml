@@ -13,7 +13,9 @@ prompts:
 providers:
   - file://../common/provider_gpt4.1.yaml
 
-defaultTest: file://../common/juez_gpt5.yaml
+defaultTest: 
+  options:
+    provider: file://../common/juez_gpt5.yaml
 
 # 3) Tests - Variables + assertiones (opcionales) 
 tests:
