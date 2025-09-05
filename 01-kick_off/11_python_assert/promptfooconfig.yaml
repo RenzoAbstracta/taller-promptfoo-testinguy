@@ -7,6 +7,11 @@ description: "Python assertion"
 providers:  
   - file://../../common/provider_gpt4.1.yaml
 prompts:
-  - "Responde exactamente 43 palabras sobre Montevideo"
-
+  - "Responde exactamente 3 palabras sobre Montevideo"
 tests:
+  - assert:
+      - type: python
+        value: |
+          words = output.strip().split()
+          return 1.0 if len(words) == 3 else 0.0
+        threshold: 0.9

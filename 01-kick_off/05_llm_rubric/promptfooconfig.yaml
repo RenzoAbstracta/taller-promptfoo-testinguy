@@ -19,4 +19,7 @@ prompts:
   - "Hablar en 2-3 frases sobre {{pais}}"
 tests:
   - vars:
-      pais: #escribe un pais y completa el assertion
+      pais: "Uruguay"
+    assert:
+      - type: llm-rubric
+        value: "Debe mencionar continente, paises limitrofes, poblacion y cultura."

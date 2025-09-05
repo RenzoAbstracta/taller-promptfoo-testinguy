@@ -7,3 +7,10 @@ providers:
 prompts:
   - "Dime en una frase por qué Montevideo es una buena ciudad para visitar en 2025"
 tests:
+  - assert:
+      - type: contains
+        value: "Montevideo"
+      - type: regex
+        value: "\\b20\\d{2}\\b"
+      - type: contains
+        value: "playas"

@@ -13,3 +13,10 @@ prompts:
     Ana,30
     Luis,25
 tests:
+  - assert:
+      # 1) Estructura JSON válida y conforme al esquema
+      - type: is-json
+        value: file://schema.json
+      # 2) Contenido: comprueba que los datos del CSV estén en el JSON
+      - type: javascript
+        value: file://assert.js

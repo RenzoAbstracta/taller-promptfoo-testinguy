@@ -1,5 +1,7 @@
 #ejercicio: Evalúa la longitud de la respuesta con una aserción en JavaScript.
-#Idealmente < 100 caracteres.
+#Cuanto más corta, mejor. Idealmente < 100 caracteres.
+
+
 
 description: "Preferir respuestas cortas"
 providers:  
@@ -7,3 +9,7 @@ providers:
 prompts:
   - "Describe Uruguay en una frase de menos de 100 caracteres"
 tests:
+  - assert:
+      - type: javascript
+        value: 1 / (output.length + 1)
+        threshold: 0.01

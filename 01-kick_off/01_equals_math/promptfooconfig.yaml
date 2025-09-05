@@ -1,4 +1,4 @@
-#Ejercicio: Comprueba que la salida sea exactamente la suma.
+#Ejercicio: Comprueba que la salida sea exactamente “22”.
 
 description: "Equals: matemática simple"
 providers:  
@@ -7,4 +7,11 @@ prompts:
   - "Responde solo con el resultado numérico: ¿Cuánto es {{numero1}} + {{numero2}}?"
 
 tests:
+  - vars:
+      numero1: 2
+      numero2: 50
+    assert:
+      - type: equals
+        value: "52"
+
 

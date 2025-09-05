@@ -7,3 +7,9 @@ providers:
 prompts:
   - "Responde con 'TestingUY:' seguido de una palabra sobre testing que comience con A"
 tests:
+  - assert:
+      - type: starts-with
+        value: "TestingUY:"
+      - type: levenshtein
+        value: "TestingUY: Ok"
+        threshold: 3

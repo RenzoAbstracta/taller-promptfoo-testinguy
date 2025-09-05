@@ -1,5 +1,7 @@
 #Ejercicio: Evalúa la factualidad de la respuesta con referencia a un valor esperado. (ground truth).
 
+
+
 description: "Factuality con referencia"
 
 providers:  
@@ -7,8 +9,11 @@ providers:
 
 defaultTest:
   options:
-    provider: file://../../common/juez_gpt5.yaml
+    provider: file://../common/juez_gpt5.yaml
 
 prompts:
   - "Capital de Uruguay"
 tests:
+  - assert:
+      - type: factuality
+        value: "Montevideo"

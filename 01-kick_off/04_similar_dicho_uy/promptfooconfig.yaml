@@ -3,7 +3,6 @@
 
 #Aca se usa el juez embedding para evaluar la similitud
 
-
 description: "Similarity (embeddings) – Dicho uruguayo"
 providers:  
   - file://../../common/provider_gpt4.1.yaml
@@ -16,5 +15,10 @@ prompts:
   - "Completar el {{dicho}}"
 tests:
   - vars:
-      dicho: "más vale pájaro en mano que..." #escribir el assert
-    
+      dicho: "más vale pájaro en mano que..."
+    assert:
+      - type: similar
+        value:
+          - "100 volando"
+          - "cien volando"
+        threshold: 0.75

@@ -5,5 +5,12 @@ providers:
   - file://../../common/provider_gpt4.1.yaml
 prompts:
   - "Devuelve un objeto JSON con 'lat' y 'lon' numéricos, sin texto extra" #{lat: -34.9011, lon: -56.1645}
-
 tests:
+  - assert:
+      - type: is-json
+        value:
+          type: object
+          required: [lat, lon]
+          properties:
+            lat: { type: number, minimum: -90, maximum: 90 }
+            lon: { type: number, minimum: -180, maximum: 180 }
